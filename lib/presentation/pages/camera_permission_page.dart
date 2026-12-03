@@ -1,4 +1,3 @@
-import 'package:camera/camera.dart';
 import 'package:dsc_lesson/presentation/pages/camera_view.dart';
 import 'package:flutter/material.dart';
 import 'package:permission_handler/permission_handler.dart';
