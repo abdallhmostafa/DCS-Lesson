@@ -1,5 +1,4 @@
 import 'package:dsc_lesson/presentation/pages/camera_permission_page.dart';
-import 'package:dsc_lesson/presentation/pages/isolate_page.dart';
 import 'package:flutter/material.dart';
 
 class MyApp extends StatelessWidget {
